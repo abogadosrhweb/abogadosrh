@@ -2,9 +2,9 @@ locale: "es"
 # Configuración del backend de GitHub
 backend:
   name: github
-  repo: ixiruido/regazziharina
+  repo: abogadosrhweb/abogadosrh
   branch: main
-  base_url: https://regazziharina-decap-github-auth.ixi-b.workers.dev
+  base_url: https://abogadosrh-decap-github-aut.abogadosrhweb.workers.dev
   auth_endpoint: auth
 
 # Configuración de archivos adjuntos
