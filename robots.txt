@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://abogadosrh.com.ar/sitemap.xml

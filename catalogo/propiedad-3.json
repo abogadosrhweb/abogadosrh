@@ -1,0 +1,21 @@
+{
+  "precio": "ARS 450.000",
+  "destacado": "NO",
+  "localidad": "General Roca, Río Negro",
+  "orden": "",
+  "fotos": [
+    "../inmuebles/imagenes/propiedad-3-1.webp",
+    "../inmuebles/imagenes/propiedad-3-2.webp",
+    "../inmuebles/imagenes/propiedad-3-3.webp",
+    "../inmuebles/imagenes/propiedad-3-4.webp"
+  ],
+  "direccion": "Avenida Roca 1450",
+  "visible": "SI",
+  "capacidad": "40 personas",
+  "categoria": "Alquiler Comercial",
+  "tamanio": 120,
+  "tipo": "Local",
+  "stock": "SI",
+  "id": 1,
+  "detalles": "Espacio comercial a la calle con gran vidriera. Incluye 2 baños para el público y depósito privado al fondo. Sin habitaciones."
+}

@@ -1,0 +1,24 @@
+{
+  "precio": "USD 75.000",
+  "destacado": "NO",
+  "localidad": "Ingeniero Huergo, Río Negro",
+  "orden": "",
+  "fotos": [
+    "../inmuebles/imagenes/propiedad-7-1.webp",
+    "../inmuebles/imagenes/propiedad-7-2.webp",
+    "../inmuebles/imagenes/propiedad-7-3.webp",
+    "../inmuebles/imagenes/propiedad-7-4.webp",
+    "../inmuebles/imagenes/propiedad-7-5.webp",
+    "../inmuebles/imagenes/propiedad-7-6.webp",
+    "../inmuebles/imagenes/propiedad-7-7.webp"
+  ],
+  "direccion": "Avenida San Martín 520",
+  "visible": "SI",
+  "capacidad": "4",
+  "categoria": "Venta",
+  "tamanio": 90,
+  "tipo": "Casa",
+  "stock": "SI",
+  "id": 1,
+  "detalles": "Propiedad de 2 habitaciones y 1 baño. No tiene garage, pero incluye patio chico con parrilla. Propiedad reciclada a nuevo."
+}

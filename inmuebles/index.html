@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Venta y Alquiler de propiedades en Villa Regina - Regazzi Harina</title>
+    <meta name="description" content="Estudio Jurídico Regazzi Harina. Alquileres en Villa Regina, Río Negro. Venta y Alquiler de Propiedades en Villa Regina.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Estudio Jurídico Regazzi Harina">
+<meta name="geo.region" content="AR-R">
+<meta name="geo.placename" content="Villa Regina">
+<meta name="keywords" content="alquileres Villa Regina, estudio jurídico Villa Regina, abogados Río Negro, abogado laboral Villa Regina, abogado penal Villa Regina, venta terreno Villa Regina, sucesiones Villa Regina, alquileres Villa Regina">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:title" content="Estudio Jurídico Regazzi Harina | Venta y Alquiler de propiedades en Villa Regina">
+<meta property="og:description" content="Venta y Alquiler de propiedades en Villa Regina, Río Negro. Atención profesional en Derecho Laboral, Civil, Familia, Penal, Sucesiones, Contratos y otras áreas.">
+<meta property="og:url" content="https://ixiahora.com.ar/inmuebles/">
+<meta property="og:image" content="https://ixiahora.com.ar/images/og-image.jpg">
+<link rel="canonical" href="https://ixiahora.com.ar/inmuebles/">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "RealEstateAgent",
+  "name": "Regazzi Harina - Inmuebles en Villa Regina",
+  "description": "Alquileres y venta de propiedades en Villa Regina, Río Negro. Casas, departamentos, terrenos y locales comerciales.",
+  "url": "https://ixiahora.com.ar/inmuebles/",
+  "telephone": "+54 9 2985 08-1124",
+  "email": "info@regazziharina.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "25 de Mayo 87",
+    "addressLocality": "Villa Regina",
+    "addressRegion": "Río Negro",
+    "addressCountry": "AR"
+  },
+  "areaServed": {
+    "@type": "City",
+    "name": "Villa Regina"
+  }
+}
+</script>
+
+
+    
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="icon" href="../images/favicon.png" type="image/png">
+    <link
+        rel="stylesheet"
+        href="catalogo.css">
+
+</head>
+
+<body>
+
+<header>
+    <a href="../index.html" class="logo">Regazzi Harina</a>
+    <nav>
+        <a href="../index.html#inicio">Inicio</a>
+        <a href="../index.html#sobre-nosotros">Nosotros</a>
+        <a href="../index.html#servicios">Servicios</a>
+        <a href="../index.html#avisos">Avisos</a>
+        <a href="../index.html#catalogo">Inmuebles</a>
+        <a href="../index.html#contacto">Contacto</a>
+        <a href="../index.html#ubicacion">Ubicación</a>
+    </nav>
+</header>
+
+<main
+    id="catalogo-app"
+    class="catalogo"
+>
+
+    <div class="catalogo-header">
+        <h1>Alquileres y Venta de Propiedades en Villa Regina</h1>
+        <p>Casa, departamento, terreno o local comercial en alquiler o venta en Villa Regina, Río Negro. Consultá disponibilidad, precios y condiciones directamente por WhatsApp.</p>
+    </div>
+
+        <div class="catalogo-controles">
+
+            <div class="buscador">
+
+                <span>
+                    🔎
+                </span>
+
+                <input
+                    type="search"
+                    id="buscador"
+                    placeholder="Buscar propiedades..."
+                    autocomplete="off"
+                >
+
+            </div>
+
+            <div class="filtros-grupo">
+                <select
+                    id="localidades-select"
+                    class="localidades-select"
+                    aria-label="Localidades"
+                >
+                    <option value="Todas">Localidad</option>
+                </select>
+
+                <select
+                    id="categorias-select"
+                    class="categorias-select"
+                    aria-label="Categorías"
+                >
+                    <option value="Todas">Categoría</option>
+                </select>
+
+                <select
+                    id="ordenar"
+                    aria-label="Ordenar productos"
+                >
+
+                    <option value="orden">
+                        Ordenar
+                    </option>
+
+                    <option value="precio-asc">
+                        Precio: menor a mayor
+                    </option>
+
+                    <option value="precio-desc">
+                        Precio: mayor a menor
+                    </option>
+
+                </select>
+            </div>
+
+        </div>
+
+
+    <div class="catalogo-info">
+
+        <span id="contador">
+            Cargando propiedades...
+        </span>
+
+    </div>
+
+
+    <section
+        id="productos"
+        class="productos"
+    >
+    </section>
+
+
+    <div
+        id="sinResultados"
+        class="sin-resultados oculto"
+    >
+
+        <div class="sin-resultados-icono">
+            🔎
+        </div>
+
+        <h2>
+            No encontramos propiedades
+        </h2>
+
+        <p>
+            Probá con otro término o categoría.
+        </p>
+
+    </div>
+
+
+    <!-- PAGINACIÓN -->
+
+    <nav
+        id="paginacion"
+        class="paginacion"
+        aria-label="Paginación del catálogo"
+    >
+    </nav>
+
+    <!-- MODAL DE PRODUCTO (para fallback si no hay comunicación con página principal) -->
+    <div id="producto-modal" class="producto-modal oculto">
+        <div class="modal-content">
+            <div class="modal-brand">REGAZZI-HARINA</div>
+            <button class="modal-close" aria-label="Cerrar modal">
+                ✕
+            </button>
+            <div class="modal-scroll-wrapper">
+                <div class="modal-body">
+                    <div class="modal-imagen">
+                        <div class="slider-container">
+                            <button class="slider-arrow slider-prev" aria-label="Imagen anterior">
+                                ‹
+                            </button>
+                            <div class="slider-main">
+                                <img id="modal-img" src="" alt="">
+                                <div id="zoom-lens" class="zoom-lens"></div>
+                            </div>
+                            <button class="slider-arrow slider-next" aria-label="Imagen siguiente">
+                                ›
+                            </button>
+                        </div>
+                        <div class="slider-thumbnails" id="slider-thumbnails"></div>
+                    </div>
+                    <div class="modal-info">
+                        <span id="modal-categoria" class="modal-categoria"></span>
+                        <div class="modal-header-info">
+                            <h2 id="modal-nombre"></h2>
+                            <div class="modal-header-info-right">
+                                <div id="modal-precio" class="modal-precio"></div>
+                                <div id="modal-stock" class="modal-stock"></div>
+                            </div>
+                        </div>
+                        <div id="modal-descripcion" class="modal-descripcion"></div>
+                        <div class="modal-botones">
+                            <button id="modal-compartir" class="modal-compartir-btn">
+                                Compartir
+                            </button>
+                            <button id="modal-whatsapp" class="modal-whatsapp-btn">
+                                Consultar
+                            </button>
+                        </div>
+                        <div id="modal-mapa" class="modal-mapa"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+</main>
+
+<footer>
+    <div class="footer-grid">
+
+        <div class="footer-col">
+            <h4>El Estudio</h4>
+            <p>Estudio Jurídico Regazzi Harina, abogados en Villa Regina, Río Negro. Asesoramiento y representación legal en distintas áreas del Derecho.</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Navegación</h4>
+            <ul>
+                <li><a href="../index.html#inicio">Inicio</a></li>
+                <li><a href="../index.html#sobre-nosotros">Nosotros</a></li>
+                <li><a href="../index.html#servicios">Servicios</a></li>
+                <li><a href="../index.html#catalogo">Inmuebles</a></li>
+                <li><a href="../index.html#consultas-online">Consultas Online</a></li>
+                <li><a href="../index.html#avisos">Avisos</a></li>
+                <li><a href="../index.html#contacto">Contacto</a></li>
+                <li><a href="../index.html#ubicacion">Ubicación</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Oficina Central</h4>
+
+            <ul>
+                <li><a href="mailto:info@regazziharina.com">info@regazziharina.com</a></li>
+            </ul>
+
+            <p>
+                Horario: Lun a Vie<br>
+                9:00 a 13:00 hs<br>
+                16:00 a 20:00 hs<br>
+                25 de Mayo 87<br>
+                Villa Regina, Río Negro
+            </p>
+
+            <ul>
+                <li><a href="https://wa.me/5492985081124?text=Hola,%20quisiera%20hacer%20una%20consulta.">WhatsApp: +54 9 2985 08-1124</a></li>
+            </ul>
+
+        </div>
+
+        <div class="footer-col">
+            <h4>QR</h4>
+            <p>
+                <img src="../images/qr.jpg" alt="Código QR del Estudio Jurídico Regazzi Harina" style="max-width: 100px; width: 100%; height: auto;"><br>
+                Accede desde<br> el celular
+            </p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Estudio Jurídico Regazzi Harina. Todos los derechos reservados.</p>
+        <p class="footer-disclaimer">La información de este sitio es orientativa y no reemplaza una consulta profesional.</p>
+        <a href="https://patagoniacodex.com.ar/" style="font-size: 0.6rem; text-decoration: none; color: rgb(32, 30, 30);">PATAGONIA CODEX</a>
+    </div>
+</footer>
+
+<a href="https://wa.me/5492984520957?text=Hola,%20quisiera%20hacer%20una%20consulta." class="whatsapp-float" target="_blank" rel="noopener noreferrer" title="Contactar por WhatsApp">
+    <svg viewBox="0 0 32 32">
+        <path d="M16 2a13 13 0 0 0-11.3 19.4L3 29l7.8-2A13 13 0 1 0 16 2zm0 24a11 11 0 0 1-5.6-1.5l-.4-.2-4.6 1.2 1.2-4.5-.3-.4A11 11 0 1 1 16 26zm6-8.2c-.3-.2-1.9-1-2.2-1-.3-.2-.5-.2-.8.2s-1 1.2-1.2 1.5-.4.3-.8.1a10 10 0 0 1-3-1.8 11 11 0 0 1-2-2.6c-.3-.5 0-.8.2-1l.6-.7.3-.5c.2-.3.1-.6 0-.8s-.7-1.7-1-2.4c-.3-.7-.6-.6-.8-.6h-.7a1.4 1.4 0 0 0-1 1.1A5.3 5.3 0 0 0 9 14a11 11 0 0 0 4.6 6.1c.5.3 1 .6 1.7.8a6.4 6.4 0 0 0 2.6.8 4.3 4.3 0 0 0 2.9-2 3.5 3.5 0 0 0 .2-2.1c-.1-.3-.4-.5-.8-.7z"/>
+    </svg>
+</a>
+
+<script src="./catalogo.js?v=2"></script>
+
+</body>
+
+</html>

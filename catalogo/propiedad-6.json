@@ -1,0 +1,19 @@
+{
+  "precio": "ARS 1.200.000",
+  "destacado": "NO",
+  "localidad": "General Roca, Río Negro",
+  "orden": "",
+  "fotos": [
+    "../inmuebles/imagenes/propiedad-6-1.webp",
+    "../inmuebles/imagenes/propiedad-6-2.webp"
+  ],
+  "direccion": "Mitre 710",
+  "visible": "SI",
+  "capacidad": "N/A",
+  "categoria": "Alquiler Comercial",
+  "tamanio": 1000,
+  "tipo": "Terreno",
+  "stock": "SI",
+  "id": 1,
+  "detalles": "Predio de gran superficie ideal para estacionamiento o logística. Ubicación céntrica con portón de acceso reforzado."
+}
