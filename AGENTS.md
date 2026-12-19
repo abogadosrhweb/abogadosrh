@@ -105,7 +105,7 @@ node scripts/update-image-references.js
 ## Configuración de Decap CMS
 
 - **Backend**: GitHub
-- **Repo**: ixiruido/regazziharina
+- **Repo**: abogadosrhweb/abogadosrh
 - **Branch**: main
 - **Media Folder**: assets/uploads
 - **Colecciones**:
